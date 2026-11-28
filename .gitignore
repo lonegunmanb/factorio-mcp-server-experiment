@@ -1,0 +1,45 @@
+# Local Factorio runtime state and experiment scratch data
+.cache/
+assessments/
+
+# Current-save coordination and generated assessment state
+SENATE_ADVICE.md
+*.handoff.json
+events.jsonl
+factorio-mcp-server/
+
+# Local bridge/configuration files and credentials
+factorio-mcp-bridge.json
+*.local.json
+*.local.yaml
+*.local.yml
+.env
+.env.*
+!.env.example
+
+# Temporary output and generated diagnostics
+*.log
+*.tmp
+*.bak
+*.swp
+*.swo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Large or save-specific blueprint research collections
+blueprints/defense-review/
+blueprints/mainline-review/
+blueprints/search-candidates/
+
+# Downloaded source/provenance artifacts are kept out unless explicitly curated
+blueprints/**/*.source.json
+
+# OS/editor metadata
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+

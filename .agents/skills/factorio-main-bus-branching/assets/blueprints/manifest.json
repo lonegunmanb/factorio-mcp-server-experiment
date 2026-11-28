@@ -1,0 +1,223 @@
+{
+  "source_url": "https://wiki.factorio.com/Tutorial:Main_bus/zh",
+  "source_permanent_url": "https://wiki.factorio.com/index.php?title=Tutorial:Main_bus/zh&oldid=213807",
+  "source_revision": 213807,
+  "retrieved_date": "2026-11-28",
+  "retrieval_timezone": "Asia/Shanghai",
+  "source_attribution": "Factorio Wiki contributors; individual blueprint credits retained below.",
+  "license_as_declared_on_page": "CC BY-NC-SA 3.0 unless otherwise noted",
+  "license_url": "https://creativecommons.org/licenses/by-nc-sa/3.0/",
+  "source_snapshot_workspace_path": ".cache/main-bus-research/page.html",
+  "source_snapshot_sha256": "8612e7be8ae2155a40759d37b5ec2edd00efa7829c1bae084d82371d1519524a",
+  "expected_unique_blueprints": 7,
+  "extraction_note": "21 repeated HTML occurrences deduplicated to 7 strings; one unique string per gallery item. No import code changed; decoded JSON is pretty-printed only. SHA-256 covers the ASCII import string without its final file newline.",
+  "validation_scope": "Offline decoding and file integrity only; no game import, construction, or throughput tests performed.",
+  "image_only_examples": [
+    {
+      "figure_page": "https://wiki.factorio.com/File:4-split-priority.png",
+      "purpose": "Priority splitter example; no import string embedded in this revision."
+    },
+    {
+      "figure_page": "https://wiki.factorio.com/File:Main_bus_example.png",
+      "purpose": "Whole-factory bus illustration; no import string embedded in this revision."
+    }
+  ],
+  "blueprints": [
+    {
+      "id": "two-belt-right-a",
+      "source_order": 1,
+      "title_zh": "双带右分支 A",
+      "label": "2-split right (by /u/unique_2) a",
+      "import_file": "two-belt-right-a.txt",
+      "decoded_file": "two-belt-right-a.json",
+      "string_length": 497,
+      "sha256": "d98813ad55963eab65713b3051bf0a67f7428d92171423ed4fbdaecaa68ed065",
+      "version_encoded": 64426672129,
+      "version_parts": [
+        0,
+        15,
+        33,
+        1
+      ],
+      "entity_count": 18,
+      "entity_counts": {
+        "transport-belt": 12,
+        "underground-belt": 2,
+        "splitter": 4
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": "/u/unique_2",
+      "author_note": "Page and blueprint label credit this author.",
+      "source_figure_page": "https://wiki.factorio.com/File:2-split_variant_a.png",
+      "source_figure_image": "https://wiki.factorio.com/images/2-split_variant_a.png"
+    },
+    {
+      "id": "two-belt-right-b",
+      "source_order": 2,
+      "title_zh": "双带右分支 B",
+      "label": "2-split right (by /u/unique_2) b",
+      "import_file": "two-belt-right-b.txt",
+      "decoded_file": "two-belt-right-b.json",
+      "string_length": 473,
+      "sha256": "01539428589b345d61087aa70c5f4330666766d64a02f578ad2763ce6d6a8e96",
+      "version_encoded": 64426672129,
+      "version_parts": [
+        0,
+        15,
+        33,
+        1
+      ],
+      "entity_count": 17,
+      "entity_counts": {
+        "transport-belt": 11,
+        "splitter": 4,
+        "underground-belt": 2
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": "/u/unique_2",
+      "author_note": "Page and blueprint label credit this author.",
+      "source_figure_page": "https://wiki.factorio.com/File:2-split_variant_b.png",
+      "source_figure_image": "https://wiki.factorio.com/images/2-split_variant_b.png"
+    },
+    {
+      "id": "four-belt-left",
+      "source_order": 3,
+      "title_zh": "四带左分支",
+      "label": "4-split l",
+      "import_file": "four-belt-left.txt",
+      "decoded_file": "four-belt-left.json",
+      "string_length": 457,
+      "sha256": "40a67b1e93a6513c6d47f262ea7b763b9465476ec26f3f7da62affe64d499fe0",
+      "version_encoded": 68721836034,
+      "version_parts": [
+        0,
+        16,
+        36,
+        2
+      ],
+      "entity_count": 18,
+      "entity_counts": {
+        "underground-belt": 6,
+        "transport-belt": 7,
+        "splitter": 5
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": null,
+      "author_note": "No individual blueprint author specified in this page or its embedded label.",
+      "source_figure_page": "https://wiki.factorio.com/File:4-split_l.png",
+      "source_figure_image": "https://wiki.factorio.com/images/4-split_l.png"
+    },
+    {
+      "id": "four-belt-both",
+      "source_order": 4,
+      "title_zh": "四带双侧分支",
+      "label": "4-split lr",
+      "import_file": "four-belt-both.txt",
+      "decoded_file": "four-belt-both.json",
+      "string_length": 473,
+      "sha256": "30f7f9233e9058c2d44ff425c4eadd3332fe3895b1be75c7d8708bd786b5e805",
+      "version_encoded": 64426672129,
+      "version_parts": [
+        0,
+        15,
+        33,
+        1
+      ],
+      "entity_count": 19,
+      "entity_counts": {
+        "underground-belt": 8,
+        "transport-belt": 6,
+        "splitter": 5
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": null,
+      "author_note": "No individual blueprint author specified in this page or its embedded label.",
+      "source_figure_page": "https://wiki.factorio.com/File:4-split_lr.png",
+      "source_figure_image": "https://wiki.factorio.com/images/4-split_lr.png"
+    },
+    {
+      "id": "four-belt-right",
+      "source_order": 5,
+      "title_zh": "四带右分支",
+      "label": "4-split r",
+      "import_file": "four-belt-right.txt",
+      "decoded_file": "four-belt-right.json",
+      "string_length": 457,
+      "sha256": "2dd4c8b009cbea9c2dcd68e72b53b46bf1dbb2d73c7ca6f2ab89fe90405c6257",
+      "version_encoded": 64426672129,
+      "version_parts": [
+        0,
+        15,
+        33,
+        1
+      ],
+      "entity_count": 18,
+      "entity_counts": {
+        "transport-belt": 7,
+        "underground-belt": 6,
+        "splitter": 5
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": null,
+      "author_note": "No individual blueprint author specified in this page or its embedded label.",
+      "source_figure_page": "https://wiki.factorio.com/File:4-split_r.png",
+      "source_figure_image": "https://wiki.factorio.com/images/4-split_r.png"
+    },
+    {
+      "id": "four-belt-lane-left",
+      "source_order": 6,
+      "title_zh": "四带半带均分左分支",
+      "label": "4-split left (by /u/moomaka)",
+      "import_file": "four-belt-lane-left.txt",
+      "decoded_file": "four-belt-lane-left.json",
+      "string_length": 545,
+      "sha256": "186b30ccfeb2b278e187507b06dcce606ac765d1ce6ed735220807c25a87ed01",
+      "version_encoded": 64426672129,
+      "version_parts": [
+        0,
+        15,
+        33,
+        1
+      ],
+      "entity_count": 24,
+      "entity_counts": {
+        "underground-belt": 9,
+        "transport-belt": 9,
+        "splitter": 6
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": "/u/moomaka",
+      "author_note": "Page and blueprint label credit this author.",
+      "source_figure_page": "https://wiki.factorio.com/File:4-split_l_lane.png",
+      "source_figure_image": "https://wiki.factorio.com/images/4-split_l_lane.png"
+    },
+    {
+      "id": "four-belt-lane-right",
+      "source_order": 7,
+      "title_zh": "四带半带均分右分支",
+      "label": "4-split right (by /u/moomaka)",
+      "import_file": "four-belt-lane-right.txt",
+      "decoded_file": "four-belt-lane-right.json",
+      "string_length": 545,
+      "sha256": "86c69528e97547abed19136c28dbddd994dc264337021aa14fc3053c0a63180e",
+      "version_encoded": 64426672129,
+      "version_parts": [
+        0,
+        15,
+        33,
+        1
+      ],
+      "entity_count": 24,
+      "entity_counts": {
+        "transport-belt": 9,
+        "underground-belt": 9,
+        "splitter": 6
+      },
+      "splitter_priority_settings": [],
+      "author_as_credited": "/u/moomaka",
+      "author_note": "Page and blueprint label credit this author.",
+      "source_figure_page": "https://wiki.factorio.com/File:4-split_r_lane.png",
+      "source_figure_image": "https://wiki.factorio.com/images/4-split_r_lane.png"
+    }
+  ]
+}
