@@ -2,11 +2,11 @@
 
 ## It Started Because It Seemed Fun
 
-I used to be a Factorio player, although I had not played for many years. At that time, the game did not even have nuclear power. I happened to discover the [Factorio MCP Server](https://mods.factorio.com/mod/factorio-mcp-server) and became curious: what would happen if an AI played through Factorio using MCP?
+I used to be a Factorio player, although I had not played for many years. At that time, the game did not even have nuclear power; I mostly remember playing until it was daylight again. I happened to discover the [Factorio MCP Server](https://mods.factorio.com/mod/factorio-mcp-server) and became curious: what would happen if an AI played through Factorio using MCP?
 
 At first, I started this project simply because it seemed fun. I wanted an agent to operate Factorio through MCP and see whether it could build a factory step by step, starting with resource gathering, power generation, and production.
 
-The initial goal was simple: electrify the factory, build a power plant, and gradually replace burner inserters with electric inserters. I soon found that the interesting part was not getting an agent to complete an occasional construction task. The real challenge was making it consistently choose the right actions: where resources should come from, how machines should connect, whether power was stable, whether a production line was actually running, and whether a small defensive gap could bring the factory down.
+The initial test goal was simple: electrify the factory, build a power plant, and gradually replace burner inserters with electric inserters. I soon found that the interesting part was not getting an agent to complete an occasional construction task. The real challenge was making it consistently choose the right actions: where resources should come from, how machines should connect, whether power was stable, whether a production line was actually running, and whether a small defensive gap could bring the factory down.
 
 ## From Building Machines to Building a Method
 
@@ -20,9 +20,9 @@ To improve the agent's understanding of the game, I also split Factorio Wiki mat
 
 ## The Biters Turned the Game into Systems Engineering
 
-Biters changed the focus of the experiment. Turrets could run out of ammunition, outer defenses could be damaged, and infrastructure could be destroyed. Seeing that turrets still existed was not enough to establish that the defense was safe. The agent had to inspect ammunition, health, wall damage, nearby enemies, and infrastructure that had been destroyed and therefore no longer appeared in entity listings.
+Biters changed the focus of the experiment completely. Unlike a coding environment, a Factorio world changes on its own. Even with multiple agents, a code agent can often treat a worktree as static until it writes a change; Factorio advances in ticks, pollution provokes biter attacks, and the player has to defend the factory while continuing to build it. Turrets could run out of ammunition, outer defenses could be damaged, and infrastructure could be destroyed. Seeing that turrets still existed was not enough to establish that the defense was safe. The agent had to inspect ammunition, health, wall damage, nearby enemies, and infrastructure that had been destroyed and therefore no longer appeared in entity listings.
 
-After watching biters dismantle infrastructure in front of the player while the agent was still considering how to expand production, I paused the game and added two important rules to `AGENTS.md`: pause while thinking and planning, and prioritize biter threats when an attack causes internal damage. This also made clear why the continued existence of the factory and the safety of the player have to take precedence over ordinary expansion work.
+After watching biters dismantle infrastructure in front of the player while the agent was still considering how to expand production, I paused the game and added two important rules to `AGENTS.md`: pause while thinking and planning, and prioritize biter threats when an attack causes internal damage. This made clear why the continued existence of the factory and the safety of the player have to take precedence over ordinary expansion work.
 
 However, even isolated approaches by biters, when the defenses successfully held without damage, could consume so much agent attention that research and production were no longer evaluated or advanced.
 
@@ -50,9 +50,11 @@ One of the most valuable practices from the experiment was the research window g
 
 Research takes time in the game, so the agent would often speed up the game while waiting for it. That could become dangerous if a large biter attack happened during the wait. The agent developed a script called the research guard. Before waiting for research, the main agent starts the guard asynchronously. The guard records research progress, recipe completions, player health, defensive ammunition, and facility health. Every 60 ticks it checks for nearby enemies, player health, turret ammunition, critical fire areas, and internal entity losses. If it detects approaching enemies, empty turrets, internal facility damage, an unexpected research change, or another anomaly, it pauses the game and records a structured reason for termination. At 3,600 ticks it also pauses automatically and restores the previous `on_tick` handler.
 
+The most important part of this practice is measurement discipline rather than the script itself. Research rate must use the actual tick difference and research-progress change. An interrupted window does not count as a successful target window. A single-frame inventory cannot prove sustained throughput, and recipe completion counts cannot be treated as product quantities or remaining capacity.
+
 This allowed the agent to accelerate research with a bounded safety window: if an emergency occurred, the guard paused the game and gave the agent an opportunity to respond.
 
-## Results and Unfinished Goals
+## Intermediate Results
 
 The experiment completed or verified several intermediate results:
 
@@ -64,6 +66,8 @@ The experiment completed or verified several intermediate results:
 - Repeatedly verified bounded windows for utility science and its upstream production, establishing a repeatable baseline of about `6 research units/min`.
 - Completed a live ammunition test of a belt-fed supply bridge and its output, which did not constitute wireless robot resupply.
 - Recorded the read-only defense audit, player MCP actions, and research window guard as reusable skills.
+
+## Unfinished Goals
 
 The ultimate goal was still to launch a rocket, but the experiment ended before launch. The original medium-term goals were also incomplete:
 
